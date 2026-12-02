@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// אחידות בכל הטלפונים: בטלפון הדף תמיד נבנה ברוחב 390 ומוקטן/מוגדל למסך, כך שהגדרות "טקסט גדול"/"תצוגה מוגדלת" לא משנות את המראה
+(function(){var w=Math.min(screen.width,screen.height);if(w<600){document.querySelector('meta[name=viewport]').setAttribute('content','width=390, user-scalable=yes');}})();
+</script>
+<title>RPS – Return Point Solutions | מודיעין עסקי ומניעת אובדן | מבית דיטקס טכנולוגיות</title>
+<meta name="description" content="RPS מבית דיטקס טכנולוגיות – מודיעין עסקי, חשיפת מעילות והונאות, מניעת גניבות, אובדן ופחת. 20 שנות ניסיון בזירה הביטחונית והעסקית, בדיוק ובדיסקרטיות מלאה.">
+<meta property="og:title" content="RPS – Return Point Solutions">
+<meta property="og:description" content="מבית דיטקס טכנולוגיות">
+<meta property="og:image" content="https://www.dtex.co.il/rps-logo.png">
+<link rel="icon" href="rps-logo.png">
+<link rel="alternate" hreflang="he" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+<style>
+html,body{overflow-x:hidden}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#06101d}
+a{color:#38d3e8}a:hover{color:#7fe6f2}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ping{0%{transform:scale(.6);opacity:1}30%{transform:scale(2.8);opacity:0}100%{transform:scale(2.8);opacity:0}}
+@keyframes hit{0%{opacity:1;transform:scale(1.3)}8%{opacity:1;transform:scale(1)}55%{opacity:0}100%{opacity:0}}
+@keyframes scan{from{top:0}to{top:calc(100% - 2px)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes glow{50%{opacity:.3}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+.sweep{animation:spin 4s linear infinite}.blip{animation:ping 4s ease-out infinite}.bdot{opacity:0;animation:hit 4s linear infinite}.glow{animation:glow 2s ease-in-out infinite}
+.scan{animation:scan 3.2s ease-in-out infinite alternate}.mq{animation:mq 30s linear infinite}
+.card{transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-6px);border-color:#38d3e8}
+.cta{transition:transform .2s,box-shadow .2s}.cta:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(56,211,232,.35)}
+.lng{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:14px;font-weight:700;padding:5px 12px;border-radius:999px;min-height:32px;box-sizing:border-box}
+input{font:inherit}
+@media (max-width:420px){.hlogo{height:36px!important;padding:3px 6px!important}.hbtn{padding:8px 12px!important;font-size:14px!important;min-height:40px!important}.htxt{font-size:14px!important}.hsub{font-size:11px!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div dir="rtl" lang="he" style="font-family: Heebo, system-ui, sans-serif; color: #ffffff; background: #06101d; overflow: hidden">
+
+<header style="position: sticky; top: 0; z-index: 5; background: rgba(6,16,29,.92); backdrop-filter: blur(10px); border-bottom: 1px solid #1b2c46">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 8px 20px; display: flex; gap: 8px">
+<a class="lng" href="index.html" hreflang="he" style="background: #38d3e8; color: #06101d"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="22" height="16" rx="2" fill="#ffffff"></rect><rect y="2" width="22" height="2.2" fill="#0038b8"></rect><rect y="11.8" width="22" height="2.2" fill="#0038b8"></rect><path d="M11 4.6l2.9 5H8.1zM11 11.4l-2.9-5h5.8z" fill="none" stroke="#0038b8" stroke-width=".9"></path></svg>עברית</a>
+<a class="lng" href="en.html" hreflang="en" style="background: transparent; color: #ffffff; border: 1px solid #2c4a75"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="22" height="16" rx="2" fill="#ffffff"></rect><path d="M0 0h22v1.23H0zM0 2.46h22v1.23H0zM0 4.92h22v1.23H0zM0 7.38h22v1.23H0zM0 9.85h22v1.23H0zM0 12.31h22v1.23H0zM0 14.77h22V16H0z" fill="#b22234"></path><rect width="9.5" height="8.6" fill="#3c3b6e"></rect><g fill="#ffffff"><circle cx="2" cy="2" r=".55"></circle><circle cx="4.7" cy="2" r=".55"></circle><circle cx="7.4" cy="2" r=".55"></circle><circle cx="3.3" cy="4.3" r=".55"></circle><circle cx="6" cy="4.3" r=".55"></circle><circle cx="2" cy="6.6" r=".55"></circle><circle cx="4.7" cy="6.6" r=".55"></circle><circle cx="7.4" cy="6.6" r=".55"></circle></g></svg>English</a>
+</div>
+</div>
+</header>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 48px 20px 56px">
+<div class="in" dir="ltr" style="display: flex; justify-content: flex-start; padding-bottom: 18px; margin-bottom: 32px; border-bottom: 1px solid #1b2c46">
+<div style="display: inline-flex; flex-direction: column; align-items: center; gap: 8px; max-width: 100%">
+<img src="rps-logo-light.png" alt="RPS – Return Point Solutions" style="display: block; width: 420px; max-width: 100%; height: auto">
+<p dir="rtl" style="margin: 0; font-size: clamp(18px, 2.2vw, 22px); font-weight: 700; color: #38d3e8; text-align: center">מבית דיטקס טכנולוגיות</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 520px; min-width: 0">
+<h1 class="in d1" style="margin: 0 0 24px; font-size: clamp(38px, 5vw, 62px); line-height: 1.12; font-weight: 800">כדי להגן על העסק שלך – צריך <span style="color: #38d3e8">לראות</span> מה שאחרים לא רואים</h1>
+<p class="in d2" style="margin: 0; font-size: 21px; line-height: 1.75; color: #e3eaf4; max-width: 620px">בעולם שבו אובדן תפעולי, גניבות פנימיות, מעילות והונאות עסקיות הופכים לשגרה – RPS מבית דיטקס טכנולוגיות מציעה לך יתרון מקצועי חד ובלתי מתפשר, שליטה מלאה מקצה לקצה בסיכונים מבית ומחוץ, בדיוק ובדיסקרטיות מלאה.</p>
+</div>
+<div class="in d2" style="flex: 0 1 420px; min-width: 0; display: flex; justify-content: center">
+<div aria-hidden="true" style="position: relative; width: 100%; max-width: 420px; aspect-ratio: 1; border-radius: 50%; border: 1px solid #23406a; background: #081628; overflow: hidden; clip-path: circle(50%)">
+<div style="position: absolute; inset: 16%; border-radius: 50%; border: 1px solid #1d3558"></div>
+<div style="position: absolute; inset: 33%; border-radius: 50%; border: 1px solid #1d3558"></div>
+<div style="position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: #1d3558"></div>
+<div style="position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: #1d3558"></div>
+<div class="sweep" style="position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, rgba(56,211,232,0) 0%, rgba(56,211,232,0) 76%, rgba(56,211,232,.55) 100%)"></div>
+
+<div class="bdot" style="position: absolute; top: 26%; left: 62%; width: 10px; height: 10px; border-radius: 50%; background: #ff3b3b; box-shadow: 0 0 10px #ff3b3b; animation-delay: -3.67s"><div class="blip" style="position: absolute; inset: 0; border-radius: 50%; border: 2px solid #ff3b3b; animation-delay: -3.67s"></div></div>
+
+<div class="bdot" style="position: absolute; top: 64%; left: 30%; width: 10px; height: 10px; border-radius: 50%; background: #ff3b3b; box-shadow: 0 0 10px #ff3b3b; animation-delay: -1.43s"><div class="blip" style="position: absolute; inset: 0; border-radius: 50%; border: 2px solid #ff3b3b; animation-delay: -1.43s"></div></div>
+
+<div class="bdot" style="position: absolute; top: 40%; left: 22%; width: 10px; height: 10px; border-radius: 50%; background: #ff3b3b; box-shadow: 0 0 10px #ff3b3b; animation-delay: -0.80s"><div class="blip" style="position: absolute; inset: 0; border-radius: 50%; border: 2px solid #ff3b3b; animation-delay: -0.80s"></div></div>
+
+<div class="bdot" style="position: absolute; top: 72%; left: 66%; width: 10px; height: 10px; border-radius: 50%; background: #ff3b3b; box-shadow: 0 0 10px #ff3b3b; animation-delay: -2.41s"><div class="blip" style="position: absolute; inset: 0; border-radius: 50%; border: 2px solid #ff3b3b; animation-delay: -2.41s"></div></div>
+
+<div class="bdot" style="position: absolute; top: 18%; left: 38%; width: 10px; height: 10px; border-radius: 50%; background: #ff3b3b; box-shadow: 0 0 10px #ff3b3b; animation-delay: -0.21s"><div class="blip" style="position: absolute; inset: 0; border-radius: 50%; border: 2px solid #ff3b3b; animation-delay: -0.21s"></div></div>
+
+<div class="bdot" style="position: absolute; top: 50%; left: 80%; width: 10px; height: 10px; border-radius: 50%; background: #ff3b3b; box-shadow: 0 0 10px #ff3b3b; animation-delay: -2.98s"><div class="blip" style="position: absolute; inset: 0; border-radius: 50%; border: 2px solid #ff3b3b; animation-delay: -2.98s"></div></div>
+
+<div style="position: absolute; top: 50%; left: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: #ffffff"></div>
+</div>
+</div>
+</div>
+</section>
+
+<div dir="ltr" aria-hidden="true" style="border-top: 1px solid #1b2c46; border-bottom: 1px solid #1b2c46; background: #0a1626; padding: 18px 0; overflow: hidden">
+<div class="mq" style="display: flex; width: max-content; gap: 48px; font-size: 21px; font-weight: 700; color: #c5d2e3; white-space: nowrap">
+<span><span style="color: #38d3e8">◆</span>  חשיפת מעילות והונאות</span><span><span style="color: #38d3e8">◆</span>  גניבות</span><span><span style="color: #38d3e8">◆</span>  מניעת אובדן ופחת</span><span><span style="color: #38d3e8">◆</span>  הגדלת רווחיות</span><span><span style="color: #38d3e8">◆</span>  בקרות פיזיות וטכנולוגיות</span><span><span style="color: #38d3e8">◆</span>  ניטור מתקדם</span><span><span style="color: #38d3e8">◆</span>  מנהלי ביטחון ייעודיים</span><span><span style="color: #38d3e8">◆</span>  כתיבת פק&quot;מים</span><span><span style="color: #38d3e8">◆</span>  תיקי שטח</span><span><span style="color: #38d3e8">◆</span>  ניהול וסקרי סיכונים</span><span><span style="color: #38d3e8">◆</span>  חשיפת מעילות והונאות</span><span><span style="color: #38d3e8">◆</span>  גניבות</span><span><span style="color: #38d3e8">◆</span>  מניעת אובדן ופחת</span><span><span style="color: #38d3e8">◆</span>  הגדלת רווחיות</span><span><span style="color: #38d3e8">◆</span>  בקרות פיזיות וטכנולוגיות</span><span><span style="color: #38d3e8">◆</span>  ניטור מתקדם</span><span><span style="color: #38d3e8">◆</span>  מנהלי ביטחון ייעודיים</span><span><span style="color: #38d3e8">◆</span>  כתיבת פק&quot;מים</span><span><span style="color: #38d3e8">◆</span>  תיקי שטח</span><span><span style="color: #38d3e8">◆</span>  ניהול וסקרי סיכונים</span>
+</div>
+</div>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 88px 20px; display: flex; flex-wrap: wrap; gap: 48px">
+<div class="rv" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column">
+<img src="dtex-logo-tq.png" alt="DTEX technologies" style="align-self: flex-start; display: block; width: 170px; height: auto; margin-bottom: 18px">
+<p style="margin: 0 0 10px; color: #38d3e8; font-weight: 700; font-size: 18px">מי עומד מאחורי RPS</p>
+<h2 style="margin: 0 0 20px; font-size: clamp(32px, 4vw, 42px); font-weight: 800; line-height: 1.2">השירות שלנו – שורת הרווח שלך</h2>
+<p style="margin: 0 0 14px; font-size: 20px; line-height: 1.75; color: #e3eaf4">חברת דיטקס טכנולוגיות הינה חברה ישראלית בעלת 20 שנות ניסיון בתחום הביטחון בארץ ובעולם. ציוד וטקסטיל ביטחוני, &quot;פרויקטים מיוחדים&quot;, שירותי ביטחון וייעוץ. החברה פועלת באמצעות מספר תחומים ליעודים ברבדי הביטחון השונים.</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.75; color: #e3eaf4">כחלק מהשירותים העסקיים שאנו מספקים וכנדבך נוסף בניסיוננו רב השנים בתחום הביטחון והמודיעין העסקי – הוקמה RPS, תחום המודיעין העסקי של החברה.</p>
+</div>
+<div class="rv" style="flex: 1 1 340px; min-width: 0; border: 1px solid #1b2c46; border-radius: 20px; padding: 28px; background: #0b1829; align-self: flex-start">
+<p style="margin: 0 0 18px; font-weight: 800; font-size: 23px">ניסיון רב שנים</p>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="border: 1px solid #2c4a75; border-radius: 999px; padding: 10px 18px; font-weight: 500; font-size: 18px">תעשיות ביטחוניות</span><span style="border: 1px solid #2c4a75; border-radius: 999px; padding: 10px 18px; font-weight: 500; font-size: 18px">חברות בנייה</span><span style="border: 1px solid #2c4a75; border-radius: 999px; padding: 10px 18px; font-weight: 500; font-size: 18px">הרכבת הקלה</span><span style="border: 1px solid #2c4a75; border-radius: 999px; padding: 10px 18px; font-weight: 500; font-size: 18px">חברות קמעונאיות</span><span style="border: 1px solid #2c4a75; border-radius: 999px; padding: 10px 18px; font-weight: 500; font-size: 18px">חברות ספנות ולוגיסטיקה</span><span style="border: 1px solid #2c4a75; border-radius: 999px; padding: 10px 18px; font-weight: 500; font-size: 18px">משרדים, מוסדות ועסקים</span>
+</div>
+</div>
+</section>
+
+<section id="services" style="background: #0a1626; border-top: 1px solid #1b2c46; border-bottom: 1px solid #1b2c46">
+<div style="max-width: 1180px; margin: 0 auto; padding: 88px 20px">
+<h2 class="rv" style="margin: 0 0 40px; font-size: clamp(32px, 4vw, 42px); font-weight: 800">מה אנחנו עושים עבורך</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 18px">
+
+<div class="card rv" style="border: 1px solid #1b2c46; border-radius: 20px; padding: 28px; background: #06101d">
+<div style="font-size: 17px; font-weight: 800; color: #38d3e8; margin-bottom: 14px; letter-spacing: .1em">01</div>
+<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.35">ניטור פנים ארגוני מתקדם</h3>
+<p style="margin: 0; color: #d3dceb; line-height: 1.65; font-size: 18px">בזמן אמת.</p>
+</div>
+
+<div class="card rv" style="border: 1px solid #1b2c46; border-radius: 20px; padding: 28px; background: #06101d">
+<div style="font-size: 17px; font-weight: 800; color: #38d3e8; margin-bottom: 14px; letter-spacing: .1em">02</div>
+<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.35">מערכות ובקרות ייעודיות</h3>
+<p style="margin: 0; color: #d3dceb; line-height: 1.65; font-size: 18px">למניעת גניבות, פחת ואובדן, הונאות ועבריינות תעסוקתית.</p>
+</div>
+
+<div class="card rv" style="border: 1px solid #1b2c46; border-radius: 20px; padding: 28px; background: #06101d">
+<div style="font-size: 17px; font-weight: 800; color: #38d3e8; margin-bottom: 14px; letter-spacing: .1em">03</div>
+<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.35">איתור תהליכים בעייתיים</h3>
+<p style="margin: 0; color: #d3dceb; line-height: 1.65; font-size: 18px">שגוזלים לך רווחים מתחת לרדאר.</p>
+</div>
+
+<div class="card rv" style="border: 1px solid #1b2c46; border-radius: 20px; padding: 28px; background: #06101d">
+<div style="font-size: 17px; font-weight: 800; color: #38d3e8; margin-bottom: 14px; letter-spacing: .1em">04</div>
+<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.35">עבודה חקירתית שקטה ומקצועית</h3>
+<p style="margin: 0; color: #d3dceb; line-height: 1.65; font-size: 18px">ללא חשיפת הלקוח.</p>
+</div>
+
+<div class="card rv" style="border: 1px solid #1b2c46; border-radius: 20px; padding: 28px; background: #06101d">
+<div style="font-size: 17px; font-weight: 800; color: #38d3e8; margin-bottom: 14px; letter-spacing: .1em">05</div>
+<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.35">פרוטוקולים ונהלי מניעה מותאמים אישית</h3>
+<p style="margin: 0; color: #d3dceb; line-height: 1.65; font-size: 18px">מגובים בסקר סיכונים מתקדם.</p>
+</div>
+
+<div class="card rv" style="border: 1px solid #1b2c46; border-radius: 20px; padding: 28px; background: #06101d">
+<div style="font-size: 17px; font-weight: 800; color: #38d3e8; margin-bottom: 14px; letter-spacing: .1em">06</div>
+<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.35">הטמעת כלים טכנולוגיים חכמים</h3>
+<p style="margin: 0; color: #d3dceb; line-height: 1.65; font-size: 18px">מצלמות, זיהוי, בינה עסקית.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 88px 20px">
+<h2 class="rv" style="margin: 0; font-size: clamp(32px, 4vw, 42px); font-weight: 800; line-height: 1.25">מתאימים את עצמנו לעסק שלך <span style="color: #38d3e8">ותופרים את החליפה</span> המקצועית הנדרשת.</h2>
+</section>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 0 20px 88px; display: flex; flex-wrap: wrap; gap: 28px">
+<div class="rv" style="flex: 1 1 460px; min-width: 0; border: 1px solid #1b2c46; border-radius: 20px; padding: 32px; background: #0b1829">
+<h2 style="margin: 0 0 24px; font-size: clamp(30px, 3.6vw, 38px); font-weight: 800">למה <span style="color: #38d3e8">RPS</span></h2>
+
+<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1b2c46; font-size: 20px; line-height: 1.6"><span style="color: #38d3e8; font-weight: 800">—</span><span>ניסיון של 20 שנה בזירה הביטחונית והעסקית.</span></div>
+
+<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1b2c46; font-size: 20px; line-height: 1.6"><span style="color: #38d3e8; font-weight: 800">—</span><span>גישה מודיעינית תכליתית – לא מחפשים ראיות, מחפשים פתרון.</span></div>
+
+<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1b2c46; font-size: 20px; line-height: 1.6"><span style="color: #38d3e8; font-weight: 800">—</span><span>שיטות עבודה דיסקרטיות ואפקטיביות – בלי &quot;לעורר אבק&quot;.</span></div>
+
+<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1b2c46; font-size: 20px; line-height: 1.6"><span style="color: #38d3e8; font-weight: 800">—</span><span>תוצאות שנמדדות במספרים, לא רק בתחושות.</span></div>
+
+<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #1b2c46; font-size: 20px; line-height: 1.6"><span style="color: #38d3e8; font-weight: 800">—</span><span>יכולת פריסה בארץ ובחו&quot;ל, בהתאמה תרבותית ותפעולית מלאה.</span></div>
+
+</div>
+<div class="rv" style="flex: 1 1 460px; min-width: 0; position: relative; border: 1px solid #1b2c46; border-radius: 20px; padding: 32px; background: #0b1829; overflow: hidden">
+<div class="scan" aria-hidden="true" style="position: absolute; left: 0; right: 0; height: 2px; background: #38d3e8; box-shadow: 0 0 18px #38d3e8; opacity: .7"></div>
+<h2 style="margin: 0 0 24px; font-size: clamp(30px, 3.6vw, 38px); font-weight: 800">איך זה נראה בשטח</h2>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; font-size: 20px; line-height: 1.6">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#38d3e8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12l5 5L20 6"></path></svg>
+<span>ירידה של עשרות אחוזים באובדן תפעולי.</span>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; font-size: 20px; line-height: 1.6">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#38d3e8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12l5 5L20 6"></path></svg>
+<span>זיהוי עובדים בעייתיים, זיהוי פרצות, עצירה ומניעה עתידית.</span>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; font-size: 20px; line-height: 1.6">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#38d3e8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12l5 5L20 6"></path></svg>
+<span>חיזוק הבקרה, ההרתעה והשליטה הניהולית.</span>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; font-size: 20px; line-height: 1.6">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#38d3e8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12l5 5L20 6"></path></svg>
+<span>החזרת שליטה מלאה על מחסנים, כספים, ציוד ונתונים – נתיב הכסף, נתיב הסחורה, מחשוב ובקרה.</span>
+</div>
+
+</div>
+</section>
+
+<section style="background: #38d3e8">
+<div class="rv" style="max-width: 1180px; margin: 0 auto; padding: 80px 20px; color: #06101d">
+<p style="margin: 0 0 18px; font-size: clamp(26px, 3.4vw, 36px); font-weight: 800">RPS מבית דיטקס טכנולוגיות</p>
+<p style="margin: 0 0 18px; font-size: clamp(22px, 2.8vw, 28px); font-weight: 700; line-height: 1.5">מביאה חשיבה מודיעינית מבצעית, תצפית ניטור ובקרה, יישום שקט ודיסקרטי.</p>
+<p style="margin: 0 0 28px; font-size: 20px; line-height: 1.7; font-weight: 500">ללא פגיעה בהתנהלות היומיומית של העסק, התאמה מלאה לסביבה העסקית – כל פתרון נתפר לצורכי השטח בהתאם להערכת הסיכונים בעסק.</p>
+<p style="margin: 0; display: inline-block; background: #06101d; color: #ffffff; font-weight: 800; padding: 16px 24px; border-radius: 14px; font-size: 20px; line-height: 1.5">תוצאות מדידות – ירידה מוכחת באובדן ובנזק ישיר/עקיף והגדלת רווחיות</p>
+</div>
+</section>
+
+<section id="contact" style="max-width: 1180px; margin: 0 auto; padding: 88px 20px 72px">
+<h2 class="rv" style="margin: 0 0 36px; font-size: clamp(30px, 4.4vw, 46px); font-weight: 800; line-height: 1.25">בואו נדבר – שיחה מקצועית</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 18px">
+<div class="card rv" style="border: 1px solid #38d3e8; border-radius: 20px; padding: 28px; background: #06101d; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="glow" style="width: 10px; height: 10px; border-radius: 50%; background: #38d3e8"></span><span style="font-size: 28px; font-weight: 800; color: #ffffff">דקל</span></div>
+<a class="cta" href="tel:+972544562041" dir="ltr" style="text-decoration: none; background: #38d3e8; color: #06101d; font-weight: 800; padding: 14px 20px; border-radius: 12px; text-align: center; font-size: 20px">054-4562041</a>
+<a href="mailto:dekel@dtex.co.il" style="text-align: center; font-size: 19px; color: #ffffff">dekel@dtex.co.il</a>
+</div>
+<div class="card rv" style="border: 1px solid #38d3e8; border-radius: 20px; padding: 28px; background: #06101d; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="glow" style="width: 10px; height: 10px; border-radius: 50%; background: #38d3e8"></span><span style="font-size: 28px; font-weight: 800; color: #ffffff">גבי</span></div>
+<a class="cta" href="tel:+972503443447" dir="ltr" style="text-decoration: none; background: #38d3e8; color: #06101d; font-weight: 800; padding: 14px 20px; border-radius: 12px; text-align: center; font-size: 20px">050-3443447</a>
+<a href="mailto:gabib@dtex.co.il" style="text-align: center; font-size: 19px; color: #ffffff">gabib@dtex.co.il</a>
+</div>
+<form id="lead" class="rv" style="border: 1px solid #38d3e8; border-radius: 20px; padding: 28px; background: #06101d; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 28px; font-weight: 800">השאר פרטים לחזרה</span>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 17px">שם מלא<input type="text" name="name" required autocomplete="name" style="border: 1px solid #38d3e8; border-radius: 10px; padding: 12px; background: #ffffff; color: #06101d"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 17px">טלפון<input type="tel" name="phone" required autocomplete="tel" style="border: 1px solid #38d3e8; border-radius: 10px; padding: 12px; background: #ffffff; color: #06101d"></label>
+<button type="submit" class="cta" style="border: 0; background: #38d3e8; color: #06101d; font: inherit; font-weight: 800; font-size: 20px; padding: 14px; border-radius: 12px; cursor: pointer">שלחו – נחזור אליכם</button>
+<p id="lead-msg" role="status" style="margin: 0; font-size: 17px; min-height: 1.5em"></p>
+</form>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #1b2c46; background: #040b15">
+<div style="max-width: 1180px; margin: 0 auto; padding: 28px 20px; display: flex; flex-direction: column; gap: 6px; color: #ffffff; font-size: 17px; line-height: 1.6">
+<span style="font-weight: 800; font-size: 20px; color: #38d3e8">RPS – Return Point Solutions</span>
+<span style="font-weight: 700">דיטקס טכנולוגיות</span>
+<span>עצמון 29, ת.ד. 29 תנובות 42830</span>
+<span>דקל · <a href="tel:+972544562041" dir="ltr">054-4562041</a> · <a href="mailto:dekel@dtex.co.il">dekel@dtex.co.il</a></span>
+<span>גבי · <a href="tel:+972503443447" dir="ltr">050-3443447</a> · <a href="mailto:gabib@dtex.co.il">gabib@dtex.co.il</a></span>
+</div>
+</footer>
+</div>
+<script>
+// ===== הגדרה: אחרי שדקל מקבל מפתח מ-Web3Forms, להדביק אותו בין המירכאות (בשני הקבצים: index.html ו-en.html) =====
+const WEB3FORMS_KEY = "";
+const WHATSAPP = "972544562041";
+const T = {"waIntro": "שלום, אשמח שתחזרו אליי מ-RPS.", "waName": "שם: ", "waPhone": "טלפון: ", "sending": "שולח...", "thanks": "תודה! נחזור אליך בהקדם.", "err": "משהו השתבש. אפשר להתקשר: 054-4562041"};
+document.getElementById("lead").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const f = e.target, msg = document.getElementById("lead-msg");
+  const name = f.elements["name"].value.trim(), phone = f.elements["phone"].value.trim();
+  if (!WEB3FORMS_KEY) {
+    window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(T.waIntro + "\n" + T.waName + name + "\n" + T.waPhone + phone), "_blank");
+    return;
+  }
+  msg.textContent = T.sending;
+  try {
+    const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"},
+      body: JSON.stringify({access_key: WEB3FORMS_KEY, subject: "פנייה חדשה מאתר RPS (he)", from_name: "אתר RPS", name, phone})});
+    const j = await r.json();
+    if (j.success) { msg.textContent = T.thanks; f.reset(); } else throw 0;
+  } catch (_) { msg.textContent = T.err; }
+});
+</script>
+</body>
+</html>
